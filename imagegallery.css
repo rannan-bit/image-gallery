@@ -1,0 +1,46 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Felipa&family=Finlandica+Text:ital,wght@0,100..900;1,100..900&family=Monsieur+La+Doulaise&family=Mrs+Saint+Delafield&family=Oswald:wght@200..700&family=Outfit:wght@100..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sora:wght@100..800&family=Space+Grotesk:wght@300..700&display=swap');
+*{
+
+    border: 3px solid white;
+}
+img{
+    height: 300px;
+    width: 100px;
+    object-fit: cover;
+}
+.class1{
+    display: grid;
+    grid-template-columns: repeat(3,50% 25% 25%);
+    
+    
+}
+.class2{
+    display: grid;
+    grid-template-columns: repeat(7,18% 7% 14% 22% 9% 16% 14%);
+
+}
+.class3{
+    display: grid;
+    grid-template-columns: repeat(4,20% 35% 20% 25%);
+
+}
+h1{
+    font-size: 80px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -500px;
+    font-family: "Playfair Display", serif;
+}
+h3{
+    font-size: 40px;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -70px;
+    font-family: "Felipa", serif;
+
+}
